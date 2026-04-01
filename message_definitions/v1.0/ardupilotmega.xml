@@ -334,10 +334,10 @@
       </entry>
       <entry value="50000" name="MAV_CMD_LOC_STATUS" hasLocation="false" isDestination="false">
         <description>Custom localization status command from onboard computer.</description>
-        <param index="1" label="param1">Your value 1.</param>
-        <param index="2" label="param2">Your value 2.</param>
-        <param index="3" label="param3">Your value 3.</param>
-        <param index="4" label="param4">Your value 4.</param>
+        <param index="1" label="param1">Localization State</param>
+        <param index="2" label="param2">Scan matching Error</param>
+        <param index="3" label="param3">Odometry Timeout Landing</param>
+        <param index="4" label="param4">Pose Jump Landing</param>
         <param index="5">Empty</param>
         <param index="6">Empty</param>
         <param index="7">Empty</param>
