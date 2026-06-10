@@ -342,6 +342,16 @@
         <param index="6">Empty</param>
         <param index="7">Empty</param>
       </entry>
+      <entry value="50001" name="MAV_CMD_OBSTACLE_DETECTED" hasLocation="false" isDestination="false">
+        <description>Custom Obstacle Detection command from onboard computer.</description>
+        <param index="1" label="param1">X Obstacle Position in FRAME_BODY_FRD</param>
+        <param index="2" label="param2">Y Obstacle Position in FRAME_BODY_FRD</param>
+        <param index="3" label="param3">Z Obstacle Position in FRAME_BODY_FRD</param>
+        <param index="4" label="param4">Z Drone Altitude wrt Ground</param>
+        <param index="5">Empty</param>
+        <param index="6">Empty</param>
+        <param index="7">Empty</param>
+      </entry>
     </enum>
     <enum name="SCRIPTING_CMD">
       <entry value="0" name="SCRIPTING_CMD_REPL_START">
